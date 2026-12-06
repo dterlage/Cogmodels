@@ -54,6 +54,8 @@ If necessary, also adjust the following variable to point to the folder containi
 BASE = 'trained_models'
 ```
 
+BliMP evaluation results can be found in `blimp_sva_results.csv`.
+
 ### Complexity
 The results of the L2 syntactic complexity analyzer can be found in the folder `Results_L2SCA`.
 To get the median of the results of the L2 syntactic complexity analyzer use the content of the folder `Results_L2SCA` and run `Complexity.ipynb`.
