@@ -24,3 +24,8 @@ The results can be found in the folder `cleaned_transcripts`.
 ### Complexity
 The results of the L2 syntactic complexity analyzer can be found in the folder `Results_L2SCA`.
 To get the median of the results of the L2 syntactic complexity analyzer use the content of the folder `Results_L2SCA` and run `Complexity.ipynb`.
+
+
+### Subject-verb agreement
+The process and results of analyzing the narratives for subject-verb agreement can be found in `SLIsubjectverb.ipynb`.
+To get the results, fill in the narratives found in the folder `cleaned_transcripts/SLI-frog/xxx.txt` and `model_sentences/model_xx_output.txt`, x being the numbers.
