@@ -1,1 +1,25 @@
-# Cogmodels
+# Cognitive Models of Language Learning
+
+## External links
+The following datasets were used:
+  - BLiMP dataset: https://github.com/alexwarstadt/blimp
+  - CHILDES Clinical English Conti-Ramsden Corpus 4: https://talkbank.org/childes/access/Clinical-Eng/Conti/Conti4.html
+  - Simple Wikipedia: https://huggingface.co/datasets/rahular/simple-wikipedia
+The following software was used:
+  - L2 syntactic complexity analyzer: https://aihaiyang.com/software/l2sca/
+
+## Repository content
+
+### Data cleaning
+To clean the data from the CHILDES dataset run `Cleaning.ipynb` and adjust the following:
+```
+zip_path = "/content/Conti4.zip"
+extract_path = Path("/content/Conti4")
+output_path = Path("/content/cleaned_transcripts")
+output_zip = "/content/cleaned_transcripts.zip"
+```
+The results can be found in the folder `cleaned_transcripts`.
+
+### Complexity
+The results of the L2 syntactic complexity analyzer can be found in the folder `Results_L2SCA`.
+To get the median of the results of the L2 syntactic complexity analyzer use the content of the folder `Results_L2SCA` and run `Complexity.ipynb`.
