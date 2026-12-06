@@ -1,0 +1,6 @@
+datasets
+scikit-learn
+tokenizers
+tensorflow
+numpy
+pandas
