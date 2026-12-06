@@ -29,3 +29,6 @@ To get the median of the results of the L2 syntactic complexity analyzer use the
 ### Subject-verb agreement
 The process and results of analyzing the narratives for subject-verb agreement can be found in `SLIsubjectverb.ipynb`.
 To get the results, fill in the narratives found in the folder `cleaned_transcripts/SLI-frog/xxx.txt` and `model_sentences/model_xx_output.txt`, x being the numbers.
+
+### Generating output sentences
+In order to generate output sentences for each of the models, you can run the file `model_sentences/generate_sentences.ipynb`. This code has already been run, and the results per model are saved in the same folder as the code. `model_sentences/files_per_output` contains the same sentences but split in two files per model, so that they have an appropriate size to be put into the complexity analyzer. 
